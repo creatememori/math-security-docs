@@ -2,7 +2,7 @@
 
 说明当前未逐项验证但常见的登录认证、越权、注入、文件上传、浏览器侧防护、供应链、接口滥用及日志应急风险，并提出整改建议。
 
-Source: https://creatememori.github.io/math-security-docs/other-risks/
+Source: https://creatememori.blog/math-security-docs/other-risks/
 
 ---
 

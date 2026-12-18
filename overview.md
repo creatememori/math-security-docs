@@ -2,7 +2,7 @@
 
 汇总高职数学教学评一体化平台（v7.6）已确认漏洞、影响范围、整改优先级与验证要求。
 
-Source: https://creatememori.github.io/math-security-docs/overview/
+Source: https://creatememori.blog/math-security-docs/overview/
 
 ---
 

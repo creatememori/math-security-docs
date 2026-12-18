@@ -2,7 +2,7 @@
 
 列出页面启动时获取的学生名单、答案、成绩、评语和日志等数据，并说明最小化下发方案。
 
-Source: https://creatememori.github.io/math-security-docs/exposure/
+Source: https://creatememori.blog/math-security-docs/exposure/
 
 ---
 

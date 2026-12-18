@@ -2,7 +2,7 @@
 
 解释本手册使用的专业术语、表名、字段名和函数名。
 
-Source: https://creatememori.github.io/math-security-docs/glossary/
+Source: https://creatememori.blog/math-security-docs/glossary/
 
 ---
 

@@ -2,7 +2,7 @@
 
 说明前端页面、数据接口、身份判断和权限控制的实现位置及主要风险入口。
 
-Source: https://creatememori.github.io/math-security-docs/architecture/
+Source: https://creatememori.blog/math-security-docs/architecture/
 
 ---
 

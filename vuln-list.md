@@ -2,7 +2,7 @@
 
 按风险等级列出已验证漏洞、可被修改的内容、影响及对应整改章节。
 
-Source: https://creatememori.github.io/math-security-docs/vuln-list/
+Source: https://creatememori.blog/math-security-docs/vuln-list/
 
 ---
 

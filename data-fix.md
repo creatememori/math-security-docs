@@ -2,7 +2,7 @@
 
 从确认平台能力入手，逐步收紧字段与写入权限、迁移判分逻辑、处理上传和分享码。
 
-Source: https://creatememori.github.io/math-security-docs/data-fix/
+Source: https://creatememori.blog/math-security-docs/data-fix/
 
 ---
 

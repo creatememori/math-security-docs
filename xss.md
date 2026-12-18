@@ -2,7 +2,7 @@
 
 分析章节名、看板、错题标签等数据被写入 HTML 的位置、执行条件及修复原则。
 
-Source: https://creatememori.github.io/math-security-docs/xss/
+Source: https://creatememori.blog/math-security-docs/xss/
 
 ---
 

@@ -2,7 +2,7 @@
 
 说明本手册涉及的浏览器、数据库、权限、XSS、RLS 等基础概念与术语。
 
-Source: https://creatememori.github.io/math-security-docs/reading-guide/
+Source: https://creatememori.blog/math-security-docs/reading-guide/
 
 ---
 

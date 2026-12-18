@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://creatememori.github.io/math-security-docs/sitemap-index.xml
+Sitemap: https://creatememori.blog/math-security-docs/sitemap-index.xml

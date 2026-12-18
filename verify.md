@@ -2,7 +2,7 @@
 
 按匿名、学生、教师三类身份逐项验证权限、XSS、判分、上传、备份和发布流程，并记录证据。
 
-Source: https://creatememori.github.io/math-security-docs/verify/
+Source: https://creatememori.blog/math-security-docs/verify/
 
 ---
 

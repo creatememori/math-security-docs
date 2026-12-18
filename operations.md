@@ -2,7 +2,7 @@
 
 说明安全响应头、备份恢复、日志监控、发布流程和事件处置要求。
 
-Source: https://creatememori.github.io/math-security-docs/operations/
+Source: https://creatememori.blog/math-security-docs/operations/
 
 ---
 

@@ -2,7 +2,7 @@
 
 记录审计范围、复核结果、误删事故、恢复过程及当前数据状态。
 
-Source: https://creatememori.github.io/math-security-docs/evidence/
+Source: https://creatememori.blog/math-security-docs/evidence/
 
 ---
 

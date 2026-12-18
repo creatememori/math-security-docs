@@ -2,7 +2,7 @@
 
 分析学号姓名冒用、前端判分、教师功能缺少服务端校验及上传接口滥用问题，并给出整改方案。
 
-Source: https://creatememori.github.io/math-security-docs/business-logic/
+Source: https://creatememori.blog/math-security-docs/business-logic/
 
 ---
 

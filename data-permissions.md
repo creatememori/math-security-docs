@@ -2,7 +2,7 @@
 
 说明公开密钥、匿名接口、客户端教师模式和分享码的作用边界，以及权限限制步骤。
 
-Source: https://creatememori.github.io/math-security-docs/data-permissions/
+Source: https://creatememori.blog/math-security-docs/data-permissions/
 
 ---
 

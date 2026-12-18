@@ -2,7 +2,7 @@
 
 按步骤修改 esc、renderPrBar、看板输出和内联事件处理，并补充 CSP 安全响应头。
 
-Source: https://creatememori.github.io/math-security-docs/xss-fix/
+Source: https://creatememori.blog/math-security-docs/xss-fix/
 
 ---
 
