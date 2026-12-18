@@ -1,6 +1,6 @@
 {
   "siteName": "数学平台修复手册",
-  "url": "https://creatememori.github.io/math-security-docs/",
+  "url": "https://creatememori.blog/math-security-docs/",
   "description": "高职数学教学评一体化平台 v7.6 安全漏洞修复手册：汇总匿名读写、存储型 XSS、身份冒用、客户端判分等问题的成因、影响、整改顺序与验证方法。",
   "logoSource": "",
   "faviconSource": "/favicon.png",

@@ -32,7 +32,7 @@ npm run preview
 
 ## 部署到 GitHub Pages
 
-站点按项目仓库路径配置，仓库名为 `math-security-docs`，访问地址为 <https://creatememori.github.io/math-security-docs/>：
+站点按项目仓库路径配置，仓库名为 `math-security-docs`，公开访问地址为 <https://creatememori.blog/math-security-docs/>（`creatememori.github.io/math-security-docs/` 会跳转到该地址）：
 
 - `site.config.mjs` 中的 `SITE_URL` 和 `BASE_PATH` 控制站点地址与子路径。
 - 构建产物发布到 `gh-pages` 分支，仓库在 GitHub Settings → Pages 中将 Source 设为 **Deploy from a branch**，分支选择 `gh-pages`、目录选择 `/ (root)`。
