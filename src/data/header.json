@@ -1,0 +1,15 @@
+{
+  "logoSource": "/src/assets/images/logo/qq-logo.jpg",
+  "logoAlternateSource": "/src/assets/images/logo/qq-logo.jpg",
+  "logoAlt": "数学平台修复手册",
+  "showVersionNumber": true,
+  "themeToggle": true,
+  "search": true,
+  "searchPlaceholder": "搜索文档…",
+  "topbarLinks": [
+    {
+      "name": "首页",
+      "path": "/"
+    }
+  ]
+}

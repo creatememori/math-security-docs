@@ -1,0 +1,22 @@
+{
+  "links": [
+    {
+      "name": "安全漏洞与整改概要",
+      "path": "/overview/"
+    },
+    {
+      "name": "漏洞清单与风险分级",
+      "path": "/vuln-list/"
+    },
+    {
+      "name": "补充风险与整改建议",
+      "path": "/other-risks/"
+    },
+    {
+      "name": "审计证据与数据恢复记录",
+      "path": "/evidence/"
+    }
+  ],
+  "socials": [],
+  "footerText": "数学平台修复手册 · 本地预览 · 仅用于授权站点的安全整改"
+}

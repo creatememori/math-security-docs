@@ -1,0 +1,15 @@
+{
+  "repositoryUrl": "",
+  "editPageLabel": "编辑此页",
+  "copyPage": {
+    "enabled": true,
+    "label": "复制本页内容"
+  },
+  "feedback": {
+    "enabled": false,
+    "prompt": "本页内容是否有帮助？",
+    "action": "",
+    "inboxKey": "stratus-form",
+    "successMessage": "感谢反馈。"
+  }
+}

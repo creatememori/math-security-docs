@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "from": "/docs/",
+      "to": "/overview/",
+      "status": "301"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "homeLabel": "修复手册首页",
+  "navGroups": [
+    {
+      "name": "概述与清单",
+      "collapsed": false
+    },
+    {
+      "name": "漏洞分析与整改原则",
+      "collapsed": false
+    },
+    {
+      "name": "修复实施与上线检查",
+      "collapsed": false
+    },
+    {
+      "name": "附录与记录",
+      "collapsed": false
+    }
+  ]
+}
