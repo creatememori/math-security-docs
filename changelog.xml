@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>数学平台修复手册 changelog</title>
+<link>https://creatememori.github.io/math-security-docs/changelog/</link>
+<description>Release notes for 数学平台修复手册.</description>
+<atom:link href="https://creatememori.github.io/math-security-docs/changelog.xml" rel="self" type="application/rss+xml" />
+<item><title>1.0.0</title><link>https://creatememori.github.io/math-security-docs/changelog/#1-0-0</link><guid isPermaLink="true">https://creatememori.github.io/math-security-docs/changelog/#1-0-0</guid><pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate><description>&lt;p&gt;First public release.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Added:&lt;/strong&gt; Site published at its production domain.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Changed:&lt;/strong&gt; Placeholder copy replaced with final wording.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed:&lt;/strong&gt; Issues raised during QA.&lt;/li&gt;&lt;/ul&gt;</description></item>
+<item><title>0.5.0</title><link>https://creatememori.github.io/math-security-docs/changelog/#0-5-0</link><guid isPermaLink="true">https://creatememori.github.io/math-security-docs/changelog/#0-5-0</guid><pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate><description>&lt;p&gt;Content complete and handed over for QA.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Added:&lt;/strong&gt; Remaining documentation pages drafted and ready for review.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Changed:&lt;/strong&gt; Sidebar groups and page order revised after internal review.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Removed:&lt;/strong&gt; Starter example content no longer used by the site.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Breaking:&lt;/strong&gt; Starter components the site doesn&apos;t use are removed and no longer available to add in the editor.&lt;/li&gt;&lt;/ul&gt;</description></item>
+<item><title>0.0.0</title><link>https://creatememori.github.io/math-security-docs/changelog/#0-0-0</link><guid isPermaLink="true">https://creatememori.github.io/math-security-docs/changelog/#0-0-0</guid><pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate><description>&lt;p&gt;Development began, using the Astro Component Starter as the basis for the site.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Added:&lt;/strong&gt; Project created from the Astro Component Starter.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Added:&lt;/strong&gt; Site name and logo set in place of the starter&apos;s.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Added:&lt;/strong&gt; First documentation pages drafted.&lt;/li&gt;&lt;/ul&gt;</description></item>
+</channel>
+</rss>

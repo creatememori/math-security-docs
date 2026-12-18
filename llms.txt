@@ -1,0 +1,34 @@
+# 数学平台修复手册
+
+> 高职数学教学评一体化平台 v7.6 安全漏洞修复手册：汇总匿名读写、存储型 XSS、身份冒用、客户端判分等问题的成因、影响、整改顺序与验证方法。
+
+## Pages
+
+- [修复手册首页](https://creatememori.github.io/math-security-docs/)
+
+## 概述与清单
+
+- [安全漏洞与整改概要](https://creatememori.github.io/math-security-docs/overview.md): 汇总高职数学教学评一体化平台（v7.6）已确认漏洞、影响范围、整改优先级与验证要求。
+- [基础阅读指南](https://creatememori.github.io/math-security-docs/reading-guide.md): 说明本手册涉及的浏览器、数据库、权限、XSS、RLS 等基础概念与术语。
+- [漏洞清单与风险分级](https://creatememori.github.io/math-security-docs/vuln-list.md): 按风险等级列出已验证漏洞、可被修改的内容、影响及对应整改章节。
+- [补充风险与整改建议](https://creatememori.github.io/math-security-docs/other-risks.md): 说明当前未逐项验证但常见的登录认证、越权、注入、文件上传、浏览器侧防护、供应链、接口滥用及日志应急风险，并提出整改建议。
+
+## 漏洞分析与整改原则
+
+- [系统组成与风险入口](https://creatememori.github.io/math-security-docs/architecture.md): 说明前端页面、数据接口、身份判断和权限控制的实现位置及主要风险入口。
+- [存储型 XSS 的触发位置与修复思路](https://creatememori.github.io/math-security-docs/xss.md): 分析章节名、看板、错题标签等数据被写入 HTML 的位置、执行条件及修复原则。
+- [数据库权限缺陷：匿名读写删的原因与限制措施](https://creatememori.github.io/math-security-docs/data-permissions.md): 说明公开密钥、匿名接口、客户端教师模式和分享码的作用边界，以及权限限制步骤。
+- [数据过度下发：前端可获取的敏感信息分析](https://creatememori.github.io/math-security-docs/exposure.md): 列出页面启动时获取的学生名单、答案、成绩、评语和日志等数据，并说明最小化下发方案。
+- [身份认证、判分逻辑与业务权限缺陷](https://creatememori.github.io/math-security-docs/business-logic.md): 分析学号姓名冒用、前端判分、教师功能缺少服务端校验及上传接口滥用问题，并给出整改方案。
+
+## 修复实施与上线检查
+
+- [XSS 修复：替换不安全的 HTML 拼接](https://creatememori.github.io/math-security-docs/xss-fix.md): 按步骤修改 esc、renderPrBar、看板输出和内联事件处理，并补充 CSP 安全响应头。
+- [数据库权限收紧、受控后端与服务端判分](https://creatememori.github.io/math-security-docs/data-fix.md): 从确认平台能力入手，逐步收紧字段与写入权限、迁移判分逻辑、处理上传和分享码。
+- [上线前后的安全运维：响应头、备份、巡检与应急](https://creatememori.github.io/math-security-docs/operations.md): 说明安全响应头、备份恢复、日志监控、发布流程和事件处置要求。
+- [修复验证方案](https://creatememori.github.io/math-security-docs/verify.md): 按匿名、学生、教师三类身份逐项验证权限、XSS、判分、上传、备份和发布流程，并记录证据。
+
+## 附录与记录
+
+- [术语说明](https://creatememori.github.io/math-security-docs/glossary.md): 解释本手册使用的专业术语、表名、字段名和函数名。
+- [审计证据与数据恢复记录](https://creatememori.github.io/math-security-docs/evidence.md): 记录审计范围、复核结果、误删事故、恢复过程及当前数据状态。

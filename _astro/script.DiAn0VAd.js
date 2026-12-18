@@ -1,0 +1,1 @@
+import{f as c}from"./compiler.Bzl13KRN.js";async function o(e,s){const t=e.inlinedScripts.get(s);let n="";if(t!=null)t&&(n=`<script type="module">${t}<\/script>`);else{const r=await e.resolve(s);n=`<script type="module" src="${e.userAssetsBase?(e.base==="/"?"":e.base)+e.userAssetsBase:""}${r}"><\/script>`}return c({type:"script",id:s,content:n})}export{o as t};

@@ -1,0 +1,1 @@
+function i(t){if(t.hasAttribute("data-print-initialized"))return;t.setAttribute("data-print-initialized","");const n=t.querySelector("button");n&&(t.hidden=!1,n.addEventListener("click",()=>window.print()))}function e(){document.querySelectorAll(".print-button").forEach(i)}export{i as n,e as t};

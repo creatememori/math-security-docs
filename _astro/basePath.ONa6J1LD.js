@@ -1,0 +1,1 @@
+var e=r=>{const t=r.replace(/^\/+|\/+$/g,"");return t?`/${t}`:""};function s(r="/"){const t=e("/math-security-docs");return!r||r==="/"?t?`${t}/`:"/":!r.startsWith("/")||r.startsWith("//")||!t||r===t||r.startsWith(`${t}/`)?r:`${t}${r}`}export{s as t};
