@@ -9,7 +9,7 @@ if not exist "node_modules" (
 )
 
 echo.
-echo [2/2] Starting local preview at http://127.0.0.1:4321/
+echo [2/2] Starting local preview at http://127.0.0.1:4321/math-security-docs/
 echo Keep this window open while viewing. Press Ctrl+C to stop.
 echo.
 
